@@ -1,0 +1,6 @@
+{
+  "name": "ITACHI AI",
+  "description": "Dark crimson AI chat assistant with voice input and text-to-speech replies powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
